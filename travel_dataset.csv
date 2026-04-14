@@ -1,0 +1,301 @@
+Place,Budget,Weather,Trip_Type,Duration_Days,Rating
+Manali,8000,cold,mountains,5,4.5
+Goa,12000,hot,beach,4,4.7
+Jaipur,7000,hot,heritage,3,4.6
+Rishikesh,6000,moderate,adventure,3,4.4
+Munnar,9000,cold,nature,4,4.5
+Mumbai,15000,humid,city,5,4.3
+Jim Corbett,11000,moderate,wildlife,3,4.4
+Varanasi,5000,hot,pilgrimage,3,4.6
+Leh,18000,cold,mountains,7,4.8
+Alleppey,10000,humid,beach,3,4.5
+Udaipur,9000,hot,heritage,3,4.7
+Coorg,7000,moderate,nature,3,4.3
+Shimla,7500,cold,mountains,4,4.4
+Varkala,8000,humid,beach,3,4.2
+Agra,5000,hot,heritage,2,4.8
+Bir Billing,6500,cold,adventure,3,4.3
+Kaziranga,12000,humid,wildlife,4,4.5
+Tirupati,4000,hot,pilgrimage,2,4.4
+Darjeeling,8500,cold,mountains,5,4.5
+Pondicherry,7000,moderate,beach,3,4.3
+Hampi,4500,hot,heritage,3,4.4
+Spiti Valley,15000,cold,mountains,8,4.7
+Andaman,22000,humid,beach,6,4.8
+Delhi,10000,hot,city,4,4.2
+Ranthambore,13000,hot,wildlife,3,4.5
+Amritsar,5500,moderate,pilgrimage,3,4.6
+Auli,10000,cold,mountains,4,4.3
+Tarkarli,6000,humid,beach,3,4.0
+Mysore,6500,moderate,heritage,3,4.5
+Meghalaya,14000,humid,nature,6,4.6
+Ladakh,20000,cold,adventure,9,4.9
+Gokarna,5500,hot,beach,3,4.2
+Khajuraho,5000,hot,heritage,2,4.3
+Dudhsagar,5000,humid,adventure,2,4.2
+Wayanad,7500,moderate,nature,3,4.2
+Bangalore,8000,moderate,city,3,4.1
+Periyar,9000,moderate,wildlife,3,4.3
+Shirdi,3500,hot,pilgrimage,2,4.3
+Kasol,5000,cold,mountains,3,4.2
+Diu,6000,moderate,beach,3,3.9
+Jodhpur,7000,hot,heritage,3,4.5
+Zanskar Valley,22000,cold,adventure,8,4.6
+Valparai,6500,moderate,nature,3,4.1
+Hyderabad,8000,hot,city,3,4.3
+Gir Forest,11000,hot,wildlife,3,4.4
+Madurai,4500,hot,pilgrimage,2,4.2
+Tawang,16000,cold,mountains,7,4.6
+Kovalam,8500,humid,beach,4,4.3
+Orchha,4000,hot,heritage,2,4.1
+Jibhi,5500,cold,nature,3,4.0
+Chopta,6000,cold,mountains,4,4.3
+Lakshadweep,28000,humid,beach,5,4.7
+Lucknow,5000,moderate,city,3,4.2
+Sandakphu,9000,cold,adventure,5,4.4
+Kodaikanal,7500,moderate,nature,3,4.3
+Kolkata,7000,humid,city,3,4.2
+Sundarbans,10000,humid,wildlife,4,4.3
+Rameshwaram,4500,hot,pilgrimage,3,4.4
+Pahalgam,12000,cold,mountains,5,4.5
+Puri,5000,humid,beach,3,4.1
+Fatehpur Sikri,3500,hot,heritage,2,4.2
+Dzukou Valley,11000,cold,nature,5,4.4
+Kolad,4000,moderate,adventure,2,3.8
+Bandipur,8500,moderate,wildlife,3,4.2
+Somnath,4500,hot,pilgrimage,2,4.3
+Nainital,6500,cold,mountains,4,4.4
+Radhanagar Beach,20000,humid,beach,5,4.6
+Ahmedabad,6000,hot,heritage,3,4.1
+Chikmagalur,7000,moderate,nature,3,4.2
+Chandigarh,6000,moderate,city,2,4.0
+Bhedaghat,3500,hot,nature,2,3.9
+Dawki,13000,humid,adventure,5,4.5
+Nagarhole,9500,moderate,wildlife,3,4.3
+Badrinath,7000,cold,pilgrimage,4,4.6
+Mcleodganj,5500,cold,mountains,3,4.3
+Marari Beach,9000,humid,beach,3,4.1
+Mandu,4000,moderate,heritage,2,3.9
+Coonoor,6500,moderate,nature,3,4.1
+Pangong Lake,17000,cold,nature,6,4.7
+Ooty,7000,moderate,mountains,4,4.4
+Gangtok,9000,cold,mountains,5,4.4
+Pelling,8000,cold,mountains,4,4.2
+Mukteshwar,5500,cold,nature,3,4.1
+Kumarakom,11000,humid,nature,3,4.4
+Mahabaleshwar,6000,moderate,mountains,3,4.2
+Lonavala,4000,humid,nature,2,4.0
+Alibag,5000,humid,beach,2,3.9
+Pushkar,4500,hot,pilgrimage,2,4.3
+Bundi,3500,hot,heritage,2,4.0
+Jaisalmer,8000,hot,heritage,4,4.6
+Bikaner,5000,hot,heritage,2,4.1
+Mount Abu,6000,moderate,mountains,3,4.1
+Chittorgarh,4500,hot,heritage,2,4.3
+Rann of Kutch,10000,hot,nature,4,4.5
+Daman,5500,humid,beach,2,3.8
+Bhuj,6000,hot,heritage,3,4.0
+Saputara,4000,moderate,nature,2,3.8
+Polo Forest,3500,moderate,nature,2,3.7
+Havelock Island,24000,humid,beach,5,4.7
+Neil Island,21000,humid,beach,4,4.5
+Elephanta Caves,3000,humid,heritage,2,4.1
+Ajanta Caves,5000,hot,heritage,2,4.5
+Ellora Caves,5000,hot,heritage,2,4.6
+Aurangabad,5500,hot,city,3,4.0
+Pune,6000,moderate,city,3,4.1
+Nashik,4500,moderate,pilgrimage,2,4.0
+Mahabalipuram,4000,hot,heritage,2,4.3
+Kanyakumari,5000,hot,pilgrimage,2,4.2
+Thanjavur,4500,hot,heritage,2,4.2
+Topslip,5500,moderate,wildlife,3,4.0
+Yercaud,5500,moderate,nature,3,3.9
+Horsley Hills,4000,hot,nature,2,3.7
+Araku Valley,5000,moderate,nature,3,4.0
+Visakhapatnam,7000,humid,beach,3,4.1
+Konark,4000,hot,heritage,2,4.3
+Bhubaneswar,5500,humid,city,3,4.0
+Chilika Lake,6000,humid,wildlife,3,4.2
+Simlipal,8000,humid,wildlife,4,4.1
+Dooars,9000,humid,wildlife,4,4.2
+Kalimpong,7000,cold,mountains,3,4.1
+Puri Beach,5500,humid,beach,3,4.0
+Digha,4000,humid,beach,2,3.7
+Mandarmani,4500,humid,beach,2,3.8
+Shantiniketan,4000,moderate,heritage,2,4.0
+Murshidabad,3500,humid,heritage,2,3.8
+Tirthan Valley,7000,cold,nature,4,4.3
+Sethan,5000,cold,adventure,3,4.0
+Kheerganga,4500,cold,adventure,3,4.2
+Malana,4000,cold,adventure,2,3.9
+Triund,3500,cold,adventure,2,4.1
+Hampta Pass,8000,cold,adventure,5,4.4
+Kedarkantha,7500,cold,adventure,5,4.3
+Roopkund,9000,cold,adventure,6,4.4
+Valley of Flowers,8500,cold,nature,5,4.6
+Hemkund Sahib,7000,cold,pilgrimage,4,4.4
+Kedarnath,8000,cold,pilgrimage,5,4.7
+Gangotri,6500,cold,pilgrimage,4,4.3
+Yamunotri,7000,cold,pilgrimage,4,4.2
+Haridwar,4000,moderate,pilgrimage,2,4.4
+Mathura,3500,hot,pilgrimage,2,4.2
+Vrindavan,3500,hot,pilgrimage,2,4.1
+Dwarka,5000,hot,pilgrimage,3,4.3
+Ujjain,4000,hot,pilgrimage,2,4.2
+Bodh Gaya,5000,hot,pilgrimage,3,4.4
+Rajgir,4500,hot,heritage,2,4.0
+Nalanda,4000,hot,heritage,2,4.2
+Patna,5000,hot,city,2,3.9
+Ranchi,5500,moderate,city,3,3.9
+Netarhat,6000,moderate,nature,3,4.0
+Deoghar,4000,hot,pilgrimage,2,3.9
+Hazaribagh,5000,moderate,wildlife,3,3.8
+Betla,6500,moderate,wildlife,3,4.0
+Panchmarhi,5500,moderate,nature,3,4.1
+Kanha,10000,moderate,wildlife,4,4.5
+Bandhavgarh,11000,moderate,wildlife,4,4.4
+Pench,9000,moderate,wildlife,3,4.3
+Satpura,8000,moderate,wildlife,3,4.1
+Tadoba,9500,hot,wildlife,3,4.3
+Bhimbetka,3500,hot,heritage,2,4.1
+Sanchi,3500,moderate,heritage,2,4.2
+Gwalior,5000,hot,heritage,2,4.2
+Indore,5500,hot,city,3,4.0
+Bhopal,5000,moderate,city,3,4.0
+Khajjiar,5500,cold,nature,3,4.1
+Dalhousie,6000,cold,mountains,3,4.2
+Dharamshala,5500,cold,mountains,3,4.3
+Palampur,5000,cold,nature,3,4.0
+Kangra,4500,moderate,heritage,2,4.0
+Mandi,4000,moderate,heritage,2,3.8
+Sarahan,6000,cold,mountains,3,4.0
+Kalpa,7000,cold,mountains,4,4.2
+Chitkul,7500,cold,mountains,4,4.3
+Sangla,7000,cold,nature,4,4.1
+Kinnaur,9000,cold,mountains,5,4.4
+Nubra Valley,16000,cold,adventure,6,4.6
+Tso Moriri,17000,cold,nature,6,4.5
+Hemis,15000,cold,wildlife,5,4.3
+Srinagar,10000,cold,nature,5,4.6
+Gulmarg,12000,cold,mountains,4,4.7
+Sonmarg,11000,cold,mountains,4,4.5
+Patnitop,6000,cold,mountains,3,4.0
+Vaishno Devi,5000,cold,pilgrimage,3,4.5
+Amarnath,9000,cold,pilgrimage,5,4.6
+Shillong,10000,cold,city,4,4.3
+Cherrapunji,11000,humid,nature,4,4.4
+Mawlynnong,9000,humid,nature,3,4.3
+Majuli,8000,humid,nature,3,4.1
+Ziro Valley,10000,moderate,nature,4,4.2
+Tezpur,6000,humid,heritage,2,3.9
+Jorhat,6500,humid,nature,3,3.8
+Dibrugarh,7000,humid,city,3,3.8
+Kohima,11000,moderate,heritage,4,4.1
+Mon,12000,moderate,heritage,5,4.0
+Imphal,10000,moderate,city,3,3.9
+Loktak Lake,9000,moderate,nature,3,4.1
+Agartala,8000,humid,city,3,3.8
+Aizawl,10000,moderate,city,3,3.9
+Itanagar,11000,moderate,city,4,3.8
+Nameri,8500,humid,wildlife,3,4.0
+Manas,10000,humid,wildlife,4,4.3
+Dibru Saikhowa,9000,humid,wildlife,3,4.0
+Jog Falls,5000,humid,nature,2,4.2
+Hampi Ruins,4500,hot,heritage,3,4.4
+Badami,4000,hot,heritage,2,4.1
+Pattadakal,3500,hot,heritage,2,4.0
+Aihole,3500,hot,heritage,2,3.9
+Gol Gumbaz,4000,hot,heritage,2,4.0
+Udupi,5000,humid,beach,2,4.1
+Murudeshwar,5500,humid,beach,2,4.2
+Karwar,6000,humid,beach,3,4.0
+Malpe Beach,5000,humid,beach,2,3.9
+Kabini,10000,moderate,wildlife,3,4.4
+Dandeli,6000,moderate,adventure,3,4.1
+Kumta,5500,humid,beach,3,3.9
+Bekal,7000,humid,beach,3,4.1
+Thekkady,8000,moderate,wildlife,3,4.2
+Vagamon,6500,moderate,nature,3,4.0
+Athirappilly,5000,humid,nature,2,4.2
+Nelliampathi,6000,moderate,nature,3,3.9
+Kollam,5500,humid,city,2,3.8
+Kochi,7000,humid,city,3,4.3
+Thrissur,5000,humid,heritage,2,4.0
+Kozhikode,5500,humid,city,2,4.0
+Palakkad,4500,moderate,nature,2,3.8
+Beypore,5000,humid,beach,2,3.8
+Masinagudi,7000,moderate,wildlife,3,4.1
+Sathyamangalam,6500,moderate,wildlife,3,4.0
+Yelagiri,4500,moderate,nature,2,3.8
+Lambasingi,5000,cold,nature,2,3.9
+Gandikota,4500,hot,adventure,2,4.1
+Lepakshi,3500,hot,heritage,2,4.0
+Belum Caves,4000,hot,adventure,2,3.9
+Sri Kalahasti,4000,hot,pilgrimage,2,4.1
+Srisailam,5000,hot,pilgrimage,3,4.2
+Nagarjunasagar,5000,hot,heritage,2,3.9
+Papikondalu,7000,humid,nature,3,4.2
+Ananthagiri Hills,4000,moderate,nature,2,3.9
+Pocharam,3500,moderate,wildlife,2,3.7
+Kawal,4500,moderate,wildlife,3,3.8
+Borra Caves,5000,moderate,adventure,2,4.0
+Yana,4500,moderate,adventure,2,4.0
+Kudremukh,7000,moderate,adventure,3,4.2
+Agumbe,5500,humid,nature,2,4.1
+Chanoud,5000,hot,heritage,2,3.8
+Kumbhalgarh,6000,hot,heritage,3,4.4
+Ranakpur,5000,moderate,heritage,2,4.3
+Jawai,8000,hot,wildlife,3,4.2
+Sariska,7000,hot,wildlife,3,4.0
+Bharatpur,5000,moderate,wildlife,2,4.3
+Binsar,6000,cold,nature,3,4.1
+Ranikhet,5500,cold,mountains,3,4.1
+Almora,5000,cold,mountains,3,4.0
+Lansdowne,4500,cold,nature,2,4.0
+Chakrata,5000,cold,adventure,3,4.0
+Kanatal,5500,cold,adventure,2,4.0
+Dhanaulti,4500,cold,nature,2,3.9
+Mussoorie,6000,cold,mountains,3,4.3
+Dehradun,5000,moderate,city,2,4.0
+Corbett Falls,4000,moderate,nature,2,3.8
+Munsiyari,8000,cold,mountains,5,4.2
+Pithoragarh,7000,cold,mountains,4,4.0
+Kausani,5500,cold,nature,3,4.2
+Chaukori,5000,cold,nature,3,4.0
+Jageshwar,4000,cold,pilgrimage,2,4.0
+Tungnath,6000,cold,pilgrimage,3,4.3
+Deoria Tal,5000,cold,adventure,3,4.1
+Chandrashila,6500,cold,adventure,4,4.3
+Brahmatal,7000,cold,adventure,5,4.2
+Har Ki Dun,8000,cold,adventure,6,4.4
+Rupin Pass,9500,cold,adventure,7,4.5
+Pin Parvati,12000,cold,adventure,9,4.5
+Chadar Trek,25000,cold,adventure,10,4.7
+Stok Kangri,20000,cold,adventure,8,4.6
+Parashar Lake,5000,cold,nature,3,4.2
+Tabo,6000,cold,heritage,3,4.1
+Dhankar,6500,cold,mountains,4,4.0
+Key Monastery,7000,cold,pilgrimage,4,4.3
+Langza,7500,cold,nature,4,4.1
+Chandratal,8000,cold,nature,4,4.5
+Sissu,6000,cold,nature,3,3.9
+Solang Valley,7000,cold,adventure,3,4.3
+Naggar,5000,cold,heritage,2,4.1
+Kullu,6000,cold,nature,3,4.0
+Manikaran,4500,cold,pilgrimage,2,4.1
+Prashar Lake,5500,cold,nature,3,4.2
+Barot,4500,cold,nature,2,3.9
+Tirthan,6000,cold,adventure,3,4.1
+Kasauli,5000,cold,mountains,2,4.0
+Chail,5500,cold,mountains,2,4.0
+Kufri,4000,cold,mountains,2,3.9
+Naldehra,5000,cold,nature,2,3.8
+Tattapani,4000,hot,nature,2,3.8
+Parvati Valley,5500,cold,adventure,4,4.3
+Malshej Ghat,4000,humid,nature,2,4.0
+Matheran,4500,humid,mountains,2,4.1
+Igatpuri,3500,moderate,nature,2,3.8
+Bhandardara,4000,moderate,nature,2,4.0
+Kolhapur,5000,hot,heritage,2,4.0
+Sindhudurg,6500,humid,beach,3,4.1
+Ganpatipule,5500,humid,beach,3,4.2

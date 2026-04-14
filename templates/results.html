@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Recommendations — Wanderlust</title>
+    <meta name="description" content="Your personalized travel destination recommendations powered by AI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Floating travel icons background -->
+    <div class="floating-icons" aria-hidden="true">
+        <span class="float-icon" style="--delay: 0s; --x: 10%; --size: 2rem;">✈️</span>
+        <span class="float-icon" style="--delay: 2s; --x: 25%; --size: 1.5rem;">🏔️</span>
+        <span class="float-icon" style="--delay: 4s; --x: 40%; --size: 1.8rem;">🌊</span>
+        <span class="float-icon" style="--delay: 1s; --x: 55%; --size: 2.2rem;">🗺️</span>
+        <span class="float-icon" style="--delay: 3s; --x: 70%; --size: 1.6rem;">🏖️</span>
+        <span class="float-icon" style="--delay: 5s; --x: 85%; --size: 2rem;">⛰️</span>
+        <span class="float-icon" style="--delay: 2.5s; --x: 15%; --size: 1.4rem;">🌴</span>
+        <span class="float-icon" style="--delay: 0.5s; --x: 60%; --size: 1.7rem;">🧭</span>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="main-nav">
+        <a href="/" class="nav-brand" style="text-decoration: none;">
+            <span class="nav-icon">🧭</span>
+            <span class="nav-title">Wanderlust</span>
+        </a>
+        <div class="nav-tagline">AI-Powered Travel Recommender</div>
+    </nav>
+
+    <!-- Results Hero -->
+    <section class="results-hero" id="results-hero">
+        <div class="results-hero-content">
+            <span class="results-badge">🎯 Results</span>
+            <h1 class="results-title">Your Perfect <span class="accent">Destinations</span></h1>
+            <p class="results-subtitle">Based on your travel preferences, here are the top 5 places we recommend for you.</p>
+        </div>
+    </section>
+
+    <!-- User Preferences Summary -->
+    <section class="prefs-section" id="prefs-summary">
+        <div class="prefs-card">
+            <h3 class="prefs-heading">📋 Your Preferences</h3>
+            <div class="prefs-grid">
+                <div class="pref-chip">
+                    <span class="chip-icon">💰</span>
+                    <span class="chip-label">Budget</span>
+                    <span class="chip-value">₹{{ "{:,}".format(user_prefs.budget) }}</span>
+                </div>
+                <div class="pref-chip">
+                    <span class="chip-icon">🌤️</span>
+                    <span class="chip-label">Weather</span>
+                    <span class="chip-value">{{ user_prefs.weather }}</span>
+                </div>
+                <div class="pref-chip">
+                    <span class="chip-icon">🎯</span>
+                    <span class="chip-label">Trip Type</span>
+                    <span class="chip-value">{{ user_prefs.trip_type }}</span>
+                </div>
+                <div class="pref-chip">
+                    <span class="chip-icon">📅</span>
+                    <span class="chip-label">Duration</span>
+                    <span class="chip-value">{{ user_prefs.duration }} Days</span>
+                </div>
+                <div class="pref-chip">
+                    <span class="chip-icon">⭐</span>
+                    <span class="chip-label">Min Rating</span>
+                    <span class="chip-value">{{ user_prefs.rating }}</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommendation Cards -->
+    <section class="recommendations" id="recommendations">
+        {% for rec in recommendations %}
+        <div class="rec-card" id="rec-{{ rec.rank }}" style="animation-delay: {{ (rec.rank - 1) * 0.12 }}s;">
+            <!-- Rank Badge -->
+            <div class="rec-rank">
+                {% if rec.rank == 1 %}
+                    <span class="rank-icon">🥇</span>
+                {% elif rec.rank == 2 %}
+                    <span class="rank-icon">🥈</span>
+                {% elif rec.rank == 3 %}
+                    <span class="rank-icon">🥉</span>
+                {% else %}
+                    <span class="rank-icon rank-num">#{{ rec.rank }}</span>
+                {% endif %}
+            </div>
+
+            <!-- Place Info -->
+            <div class="rec-main">
+                <h2 class="rec-place">📍 {{ rec.place }}</h2>
+                <div class="rec-tags">
+                    <span class="rec-tag tag-weather">
+                        {% if rec.weather == 'Cold' %}❄️{% elif rec.weather == 'Hot' %}☀️{% elif rec.weather == 'Humid' %}💧{% else %}🌤️{% endif %}
+                        {{ rec.weather }}
+                    </span>
+                    <span class="rec-tag tag-type">
+                        {% if rec.trip_type == 'Mountains' %}🏔️{% elif rec.trip_type == 'Beach' %}🏖️{% elif rec.trip_type == 'Heritage' %}🏛️{% elif rec.trip_type == 'Adventure' %}🧗{% elif rec.trip_type == 'Nature' %}🌿{% elif rec.trip_type == 'City' %}🏙️{% elif rec.trip_type == 'Wildlife' %}🦁{% else %}🛕{% endif %}
+                        {{ rec.trip_type }}
+                    </span>
+                </div>
+            </div>
+
+            <!-- Details Grid -->
+            <div class="rec-details">
+                <div class="rec-detail">
+                    <span class="detail-label">Budget</span>
+                    <span class="detail-value">₹{{ "{:,}".format(rec.budget) }}</span>
+                </div>
+                <div class="rec-detail">
+                    <span class="detail-label">Duration</span>
+                    <span class="detail-value">{{ rec.duration }} Days</span>
+                </div>
+                <div class="rec-detail">
+                    <span class="detail-label">Rating</span>
+                    <span class="detail-value detail-rating">⭐ {{ rec.rating }}</span>
+                </div>
+                <div class="rec-detail">
+                    <span class="detail-label">Match</span>
+                    <span class="detail-value detail-score">{{ "%.0f"|format(rec.score * 100) }}%</span>
+                </div>
+            </div>
+
+            <!-- Match bar -->
+            <div class="match-bar-container">
+                <div class="match-bar" style="width: {{ rec.score * 100 }}%;"></div>
+            </div>
+        </div>
+        {% endfor %}
+    </section>
+
+    <!-- Try Again -->
+    <section class="try-again" id="try-again">
+        <a href="/" class="try-again-btn">
+            <span>🔄</span>
+            <span>Try Different Preferences</span>
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="footer-content">
+            <span class="footer-brand">🧭 Wanderlust</span>
+            <span class="footer-text">Built with Flask & KNN • Travel Recommendation System</span>
+        </div>
+    </footer>
+
+    <script>
+        // Add entrance animation to cards on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.rec-card').forEach(card => observer.observe(card));
+    </script>
+</body>
+</html>
